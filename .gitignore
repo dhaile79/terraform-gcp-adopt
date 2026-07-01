@@ -1,0 +1,22 @@
+# Terraform
+**/.terraform/
+**/.terraform.lock.hcl
+**/tfplan.bin
+**/plan.json
+
+# State files — never commit, always use GCS backend
+**/*.tfstate
+**/*.tfstate.backup
+
+# Auto-var files that may contain secrets
+# terraform.tfvars is intentionally committed (no secrets, just project/region/flags)
+**/terraform.tfvars.local
+**/*.auto.tfvars
+
+# SA keys and credentials — NEVER commit
+**/credentials/
+**/*-key.json
+**/*-sa-key.json
+
+# OS
+.DS_Store
